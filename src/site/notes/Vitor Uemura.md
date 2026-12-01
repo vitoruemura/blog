@@ -19,14 +19,15 @@
 filters: file.tags.contains("desenho")
 views:
   - type: cards
-    name: Galeria
+    name: Galeria Desenhos
+    imageFit: "contain"
     order:
       - file.name
     sort:
       - property: date
         direction: DESC
     image: note.cover
-    cardSize: 200
+    cardSize: 600
     imageAspectRatio: 1
 
 ```
