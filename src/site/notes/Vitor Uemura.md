@@ -27,7 +27,7 @@ views:
       - property: date
         direction: DESC
     image: note.cover
-    cardSize: 350
+    cardSize: 300
     imageAspectRatio: 1
 
 ```
