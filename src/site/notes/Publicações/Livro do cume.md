@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/publicacoes/livro-do-cume/","tags":["poema"],"dg-note-properties":{"tags":["poema"],"date":"2019-08-09"}}
+{"dg-publish":true,"permalink":"/publicacoes/livro-do-cume/","tags":["poema"],"dg-note-properties":{"tags":["poema"],"date":"2019-08-09","cover":"Images/cume.png"}}
 ---
 
 ![cume.png](/img/user/Images/cume.png)

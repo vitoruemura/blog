@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/publicacoes/mensagem-na-garrafa/","tags":["poema"],"dg-note-properties":{"date":"2012-06-09","tags":["poema"]}}
+{"dg-publish":true,"permalink":"/publicacoes/mensagem-na-garrafa/","tags":["poema"],"dg-note-properties":{"date":"2012-06-09","tags":["poema"],"cover":"Images/msg na garrafa.png"}}
 ---
 
 ![msg na garrafa.png](/img/user/Images/msg%20na%20garrafa.png)

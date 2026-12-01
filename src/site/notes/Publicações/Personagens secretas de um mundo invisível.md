@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/publicacoes/personagens-secretas-de-um-mundo-invisivel/","tags":["poema"],"dg-note-properties":{"tags":["poema"],"date":"2014-12-16"}}
+{"dg-publish":true,"permalink":"/publicacoes/personagens-secretas-de-um-mundo-invisivel/","tags":["poema"],"dg-note-properties":{"tags":["poema"],"date":"2014-12-16","cover":"Images/personagens.png"}}
 ---
 
 ![personagens.png](/img/user/Images/personagens.png)
