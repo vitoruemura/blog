@@ -16,12 +16,7 @@
 ---
 # PUBLICAÇÕES 
 ```base
-filters:
-	or:
-		- file.hasTag("desenho")
-		- and: 
-			- file.hasTag("outro")  
-
+filters: file.tags.contains("desenho")
 views:
   - type: cards
     name: Galeria Desenhos
